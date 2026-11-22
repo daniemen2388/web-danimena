@@ -386,3 +386,10 @@ footer .logo{font-size:16px;color:var(--ink)}
 @keyframes vsl-latido{50%{box-shadow:0 10px 30px rgba(0,0,0,.35),0 0 0 10px rgba(178,246,94,.25)}}
 @media (max-width:768px){.vsl-sonido span{padding:13px 20px;font-size:15px;gap:9px}.vsl-sonido svg{width:20px;height:20px}}
 @media (prefers-reduced-motion:reduce){.vsl-sonido span{animation:none}}
+
+/* logo del Agent Marketing OS (22/11): «Agent Marketing» en Syne y «OS» en puntos LED amarillos, sobre negro como en el panel */
+.amos{display:inline-flex;align-items:baseline;gap:8px;padding:10px 16px;border-radius:12px;background:#0b0b0c;color:#fff;font:700 18px/1 Syne,Geist,sans-serif;letter-spacing:-.01em;white-space:nowrap}
+.amos .amos-os{flex:0 0 auto}
+.amos.small{font-size:14px;padding:8px 12px;border-radius:10px}
+/* «Mira este vídeo de 7 minutos» destacado en el subtítulo (Dani, 22/11): negrita y subrayado lima de marcador */
+.lead-mark{color:var(--ink);font-weight:700;padding:0 .12em;background:linear-gradient(transparent 55%,var(--green) 55%);box-decoration-break:clone;-webkit-box-decoration-break:clone}
