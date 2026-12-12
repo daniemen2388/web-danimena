@@ -93,6 +93,9 @@ em{font-style:normal;color:var(--ink);padding:0 .14em;border-radius:6px;box-deco
 .closed-lock{color:#C0FF72;margin-bottom:6px}
 .closed-label{margin:0;font-family:'Geist Mono',monospace;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#A8A69F}
 .closed-title{margin:0;font-size:clamp(24px,4.4vw,44px);font-weight:800;letter-spacing:-.025em;line-height:1.1;color:#fff;text-wrap:balance}
+.plazas{display:flex;align-items:center;justify-content:center;gap:10px;width:fit-content;max-width:100%;margin:38px auto 0;padding:12px 20px;border-radius:14px;background:#141414;color:#fff;font-size:clamp(14px,3.8vw,16px);font-weight:500;line-height:1.3}
+.plazas svg{flex:none;color:#C0FF72}
+.plazas strong{font-weight:700;white-space:nowrap}
 .player.yt iframe,.player.yt #vsl-yt{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
 .player-btn{position:absolute;inset:0;width:100%;border:0;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .play-icon{width:104px;height:66px;border-radius:14px;position:relative;background:rgba(192,255,114,.95);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 10px 30px rgba(150,220,60,.45);transition:transform .15s ease}
